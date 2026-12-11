@@ -26,11 +26,11 @@ From 2018, test frameworks are written in terms of the competencies of the Curr�
 |---|---|---|
 | `2P_POST2016` | EM 2018, EM 2019, EM 2022, ENLA 2023 | ENLA 2023 reports 2P on a common measure with 2022. Whether these years are linked back to the ECE 2007–2016 scale is **to confirm**. |
 | `4P` | ECE 2016, ECE 2018, EM 2019, EM 2022, ENLA 2023, ENLA 2024, ENLA 2025 | ENLA 2024 is compared with 2019, 2022 and 2023; ENLA 2025 with 2024. Link between 2016 and 2018 **to confirm**. |
-| `2S` | ECE 2015, 2016, 2018, 2019; EM 2022; ENLA 2023; ENLA 2025 | 2015–2019 results are usually presented as a trend (linking **to confirm** in the reports); ENLA 2025 is compared with 2023. Areas vary by year (HGE 2016, CTA 2018, CyT 2019/2022/2025, Ciencias Sociales 2023, Ciudadanía 2025): only Reading and Mathematics recur. |
+| `2S` | ECE 2015, 2016, 2018, 2019; EM 2022; ENLA 2023; ENLA 2025 | 2015–2019 results are usually presented as a trend (linking **to confirm** in the reports); ENLA 2025 is compared with 2023. Areas vary by year (HGE 2016, Ciencia y Tecnología and Ciencias Sociales 2018, CyT 2019/2022/2025, Ciencias Sociales 2023, Ciudadanía 2025): only Reading and Mathematics recur. |
 | `6P` | EM 2022, ENLA 2024 | Link **to confirm**. |
 | `6P_CIUDADANIA` | EM 2013, EM 2018 | Citizenship only. |
 | `2S_ESCRITURA` | EM 2018 | Writing only. |
-| `ECE_4P_EIB` | ECE 2012–2016, 2018; ENLA 2023 | Languages assessed vary by year; ENLA 2023 assessed Spanish as a second language. |
+| `ECE_4P_EIB` | ECE 2007–2016, 2018; ENLA 2023 | Castellano as a second language and reading in the native language (2015, 2016, 2018); ENLA 2023 assessed Castellano as a second language only. Not assessed in 2019. |
 | `5S` | ENLA 2025 | First 5S assessment since EN 2004. |
 
 ## 4. Pandemic years

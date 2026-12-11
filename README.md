@@ -33,6 +33,10 @@ scripts/
   build_timeline.py components.csv -> docs/timeline.md
 ```
 
+## Access to the microdata
+
+The ECE, EM and ENLA databases are not published openly. They can be requested from MINEDU through its digital document desk: [enlinea.minedu.gob.pe](https://enlinea.minedu.gob.pe/) → *Mesa de Partes digital* → *Ingresa por primera vez* → *Nuevo trámite*.
+
 ## Periods
 
 | Period | Assessments | Design |

@@ -23,7 +23,7 @@
 | `scope` | `census`, `sample`, `sample_virtual` |
 | `areas` | areas or competencies assessed, as named by UMC |
 | `target_population` | who the assessment was meant to cover |
-| `representativeness` | levels at which results are representative (national, regional, UGEL) |
+| `representativeness` | levels at which results are representative: national, regional, UGEL, strata, school |
 | `n_students`, `n_schools` | number assessed |
 | `coverage_students_pct`, `coverage_schools_pct` | share of the target population actually assessed |
 | `comparability_group` | see `docs/comparability.md` |
