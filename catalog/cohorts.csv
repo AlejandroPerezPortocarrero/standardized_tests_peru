@@ -1,0 +1,31 @@
+cohort_entry_1P,from_component,to_component,years_apart,from_scope,to_scope,linkage,period_break,documented_link,full_chain
+1993,CRECER1996_4P,CRECER1998_6P,2,sample,sample,sample-sample,no,,CRECER1996_4P > CRECER1998_6P
+1996,EN2001_6P,EN2004_3S,3,sample,sample,sample-sample,no,,EN2001_6P > EN2004_3S
+2008,ECE2009_2P,EM2013_6P,4,census,sample,census-sample,no,,ECE2009_2P > EM2013_6P > ECE2015_2S
+2008,ECE2009_2P,ECE2015_2S,6,census,census,census-census,no,,ECE2009_2P > EM2013_6P > ECE2015_2S
+2008,EM2013_6P,ECE2015_2S,2,sample,census,census-sample,no,,ECE2009_2P > EM2013_6P > ECE2015_2S
+2009,ECE2010_2P,ECE2016_2S,6,census,census,census-census,no,,ECE2010_2P > ECE2016_2S
+2011,ECE2012_2P,ECE2018_2S,6,census,census,census-census,no,,ECE2012_2P > ECE2018_2S > EM2018_2S
+2011,ECE2012_2P,EM2018_2S,6,census,sample,census-sample,no,,ECE2012_2P > ECE2018_2S > EM2018_2S
+2012,ECE2013_2P,ECE2019_2S,6,census,census,census-census,no,https://repositorio.minedu.gob.pe/handle/20.500.12799/8918,ECE2013_2P > ECE2019_2S
+2013,ECE2014_2P,ECE2016_4P,2,census,census,census-census,no,,ECE2014_2P > ECE2016_4P > EM2018_6P
+2013,ECE2014_2P,EM2018_6P,4,census,sample,census-sample,no,,ECE2014_2P > ECE2016_4P > EM2018_6P
+2013,ECE2016_4P,EM2018_6P,2,census,sample,census-sample,no,,ECE2014_2P > ECE2016_4P > EM2018_6P
+2014,ECE2015_2P,EVA2021_2S,6,census,sample_virtual,census-sample,no,https://umc.minedu.gob.pe/wp-content/uploads/2023/02/PPT-WEB-EVA.pdf,ECE2015_2P > EVA2021_2S
+2015,ECE2016_2P,ECE2018_4P,2,census,census,census-census,no,,ECE2016_2P > ECE2018_4P > EM2022_2S > ENLA2025_5S
+2015,ECE2016_2P,EM2022_2S,6,census,sample,census-sample,no,https://repositorio.minedu.gob.pe/handle/20.500.12799/8918,ECE2016_2P > ECE2018_4P > EM2022_2S > ENLA2025_5S
+2015,ECE2016_2P,ENLA2025_5S,9,census,sample,census-sample,no,,ECE2016_2P > ECE2018_4P > EM2022_2S > ENLA2025_5S
+2015,ECE2018_4P,EM2022_2S,4,census,sample,census-sample,no,,ECE2016_2P > ECE2018_4P > EM2022_2S > ENLA2025_5S
+2015,ECE2018_4P,ENLA2025_5S,7,census,sample,census-sample,no,,ECE2016_2P > ECE2018_4P > EM2022_2S > ENLA2025_5S
+2015,EM2022_2S,ENLA2025_5S,3,sample,sample,sample-sample,no,,ECE2016_2P > ECE2018_4P > EM2022_2S > ENLA2025_5S
+2016,EM2019_4P,EVA2021_6P,2,sample,sample_virtual,sample-sample,no,,EM2019_4P > EVA2021_6P > ENLA2023_2S
+2016,EM2019_4P,ENLA2023_2S,4,sample,sample,sample-sample,no,,EM2019_4P > EVA2021_6P > ENLA2023_2S
+2016,EVA2021_6P,ENLA2023_2S,2,sample_virtual,sample,sample-sample,no,,EM2019_4P > EVA2021_6P > ENLA2023_2S
+2017,EM2018_2P,EM2022_6P,4,sample,sample,sample-sample,no,,EM2018_2P > EM2022_6P
+2018,EM2019_2P,EVA2021_4P,2,sample,sample_virtual,sample-sample,no,,EM2019_2P > EVA2021_4P > ENLA2025_2S
+2018,EM2019_2P,ENLA2025_2S,6,sample,sample,sample-sample,no,,EM2019_2P > EVA2021_4P > ENLA2025_2S
+2018,EVA2021_4P,ENLA2025_2S,4,sample_virtual,sample,sample-sample,no,,EM2019_2P > EVA2021_4P > ENLA2025_2S
+2019,EM2022_4P,ENLA2024_6P,2,sample,sample,sample-sample,no,,EM2022_4P > ENLA2024_6P
+2020,EVA2021_2P,ENLA2023_4P,2,sample_virtual,sample,sample-sample,no,,EVA2021_2P > ENLA2023_4P
+2021,EM2022_2P,ENLA2024_4P,2,sample,census,census-sample,no,,EM2022_2P > ENLA2024_4P
+2022,ENLA2023_2P,ENLA2025_4P,2,sample,sample,sample-sample,no,,ENLA2023_2P > ENLA2025_4P
