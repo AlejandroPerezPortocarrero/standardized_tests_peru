@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this catalogue, please cite it as below."
+title: "standardized_tests_peru: National Learning Assessments in Peru, 1996-2025"
+type: dataset
+authors:
+  - family-names: "Perez Portocarrero"
+    given-names: "Alejandro J."
+version: 1.0.0
+date-released: 2026-12-11
+repository-code: "https://github.com/AlejandroPerezPortocarrero/standardized_tests_peru"
+license: MIT
+keywords:
+  - Peru
+  - learning assessments
+  - standardized tests
+  - ECE
+  - ENLA
+  - education
+abstract: >-
+  Descriptive catalogue of the national standardized learning assessments run by
+  Peru's Ministry of Education (UMC-MINEDU) from 1996 to 2025: objectives, grades and
+  competencies, target population and coverage, sociodemographic variables,
+  comparability across years, and cohorts that can be followed across assessments.

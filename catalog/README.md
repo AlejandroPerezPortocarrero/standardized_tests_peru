@@ -5,7 +5,7 @@
 | column | meaning |
 |---|---|
 | `eval_id` | e.g. `ECE2015`, `ENLA2024` |
-| `family` | `national_sample`, `ece_census`, `virtual_study`, `enla` |
+| `family` | `national_sample`, `ece_census`, `longitudinal_panel`, `virtual_study`, `enla` |
 | `objective` | main purpose of the assessment, as stated by UMC/MINEDU |
 | `period` | `historic_pre2007`, `ece_2007_2019`, `pandemic`, `post_pandemic` |
 | `status` | `applied`, `suspended`, `cancelled` |
