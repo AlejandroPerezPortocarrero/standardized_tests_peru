@@ -23,7 +23,7 @@ For each assessment the catalogue records:
 
 - **Scope**: national assessments designed and run in Peru, and their antecedents. International studies with Peruvian samples (PISA, LLECE/ERCE) are out of scope.
 - **Assessments**: 29 assessment-years, 1996–2025, split into 63 grade-level components: CRECER 1996 and 1998, the Evaluaciones Nacionales 2001 and 2004, the ECE 2006–2019, the sample evaluations (EM) 2013, 2018, 2019 and 2022, the Estudio Virtual de Aprendizajes 2021, the Estudio Longitudinal de Primaria, and the ENLA 2023–2025. The suspended (2017) and cancelled (2020, EM 2021) operations are recorded too.
-- **Historic assessments (before 2007)**: national samples with different grades and frameworks each time; CRECER 1996 and 1998 covered only polidocente completo schools, mostly or only urban. ECE 2006, the first census, reached 44% of students and is not nationally representative.
+- **Historic assessments (before 2007)**: national samples with different grades and frameworks each time. CRECER 1996 and 1998 covered only urban polidocente completo schools and were norm-referenced tests built on classical test theory; EN 2001 and 2004 were national samples of public and private, urban and rural schools, including EIB schools, and moved to criterion-referenced tests scaled with Rasch models, as the ECE did from 2007. ECE 2006, the first census, reached 44% of students and is not nationally representative.
 - **Coverage figures**: the share of the target population actually assessed is filled in only where a source reports it; for most years this still needs to be taken from the technical reports.
 - **Sociodemographic variables**: documented in detail for the historic assessments from their codebooks; for the ECE, EM and ENLA they are still to be documented.
 - **To confirm**: fields marked "to confirm" (e.g. scale linking across the 2016 curricular change, the 5S areas in 2025, the ELP round years) need checking against each technical report.
@@ -61,6 +61,7 @@ One row per assessment, grade and modality.
 | `representativeness` | Levels at which results are representative |
 | `n_students`, `n_schools` | Number assessed |
 | `coverage_students_pct`, `coverage_schools_pct` | Share of the target population reached |
+| `reporting`, `measurement_model` | Norm- or criterion-referenced reporting, and classical test theory or IRT (Rasch); filled for 1996–2007 |
 | `comparability_group` | Group of components that can be compared (see [docs/comparability.md](docs/comparability.md)) |
 | `source`, `notes` | Source and warnings |
 

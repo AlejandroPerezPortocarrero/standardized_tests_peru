@@ -26,6 +26,8 @@
 | `representativeness` | levels at which results are representative: national, regional, UGEL, strata, school |
 | `n_students`, `n_schools` | number assessed |
 | `coverage_students_pct`, `coverage_schools_pct` | share of the target population actually assessed |
+| `reporting` | `norm-referenced` or `criterion-referenced` |
+| `measurement_model` | `classical test theory` or `IRT (Rasch)` |
 | `comparability_group` | see `docs/comparability.md` |
 | `source` | main source for the row |
 

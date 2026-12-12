@@ -12,6 +12,7 @@ Groups `H_CRECER1996`, `H_CRECER1998`, `H_EN2001`, `H_EN2004`, `H_ECE2006` — e
 - ECE 2006, the first census attempt (2P, reading only), reached 55% of schools and 44% of students, so its results are not nationally representative.
 - Score scales differ: CRECER 1996 reports Rasch scores per area; CRECER 1998 and EN 2001 one score per area and file; EN 2004 adds achievement levels (`NIV_*`).
 - The published CRECER 1998 4S database contains four area-score fields, whereas its technical sheet documents two (Lenguaje y Literatura, Matemática); check before using.
+- They also changed measurement approach. UMC classifies CRECER 1996 and 1998 as norm-referenced tests built on classical test theory (results reported as relative standing between groups), and EN 2001, EN 2004 and the ECE from 2007 as criterion-referenced tests scaled with item response theory (Rasch), with results reported against performance levels. (The CRECER databases nonetheless label their scores as Rasch scales.)
 - Treat them as separate cross-sections. Comparisons with post-2007 results are at most qualitative.
 
 ## 2. ECE, 2nd grade of primary, 2007–2016
